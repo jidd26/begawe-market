@@ -22,7 +22,7 @@
             </div>
 
             <div class="form-group">
-                <label for="exampleInputEmail1">Foto Toko</label>
+                <label for="exampleInputEmail1">Foto Toko/Brosur Toko</label>
                 <img class="img-preview img-fluid mb-3 col-sm-5">
                 <input type="file" name="foto_toko" value="{{ old('foto_toko')}}"
                     class="form-control @error('foto_toko') is-invalid @enderror" id="foto_toko"
@@ -35,7 +35,7 @@
             </div>
 
             <div class="form-group">
-                <label for="exampleInputEmail1">Foto KTP</label>
+                <label for="exampleInputEmail1">Foto Owner</label>
                 <img class="img-preview2 img-fluid mb-3 col-sm-5">
                 <input type="file" name="foto_ktp" value="{{ old('foto_ktp')}}"
                     class="form-control @error('foto_ktp') is-invalid @enderror" id="foto_ktp"
@@ -48,7 +48,7 @@
             </div>
 
             <div class="form-group">
-                <label for="exampleInputEmail1">Sertefikat Toko</label>
+                <label for="exampleInputEmail1">Foto KTM</label>
                 <img class="img-preview3 img-fluid mb-3 col-sm-5">
                 <input type="file" name="sertefikat_toko" value="{{ old('sertefikat_toko')}}"
                     class="form-control @error('sertefikat_toko') is-invalid @enderror" id="sertefikat_toko"

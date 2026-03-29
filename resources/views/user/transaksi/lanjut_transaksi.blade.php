@@ -79,7 +79,7 @@
                                 </li>
                             </ul>
                         </nav>
-                        <a class="mobile-show search-bar-icon" href="#"><i class="fas fa-search"></i></a>
+
                         <div class="mobile-menu"></div>
                         <!-- menu end -->
                     </div>
@@ -114,7 +114,7 @@
                 <div class="col-lg-9 offset-lg-2 text-center">
                     <div class="hero-text">
                         <div class="hero-text-tablecell">
-                            <p class="subtitle">ECO<b>BOOK</b></p>
+                            <p class="subtitle">BEGAWE<b>MARKET</b></p>
                             <h1>Selamat Datang <b>{{Auth::user()->first_name}}</b></h1>
                             <div class="hero-btns">
                                 <a href="{{route('logout-user')}}" class="bordered-btn">Log Out</a>

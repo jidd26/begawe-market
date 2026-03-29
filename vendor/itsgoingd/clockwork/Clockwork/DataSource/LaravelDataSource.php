@@ -2,8 +2,7 @@
 
 use Clockwork\DataSource\DataSource;
 use Clockwork\Helpers\Serializer;
-use Clockwork\Request\Log;
-use Clockwork\Request\Request;
+use Clockwork\Request\{Log, Request};
 
 use Illuminate\Contracts\Foundation\Application;
 use Symfony\Component\HttpFoundation\Response;
@@ -200,11 +199,24 @@ class LaravelDataSource extends DataSource
 	{
 		if (! isset($this->app['auth'])) return;
 		if (! ($user = $this->app['auth']->user())) return;
-		if (! isset($user->email) || ! isset($user->id)) return;
 
-		$request->setAuthenticatedUser($user->email, $user->id, [
-			'email' => $user->email,
-			'name'  => !method_exists($user, 'name') && isset($user->name) ? $user->name : null
+		if ($user instanceof \Illuminate\Database\Eloquent\Model) {
+			// retrieve attributes in this awkward way to make sure we don't trigger exceptions with Eloquent strict mode on
+			$keyName = method_exists($user, 'getAuthIdentifierName') ? $user->getAuthIdentifierName() : $user->getKeyName();
+			$user = $user->getAttributes();
+
+			$userId = $user[$keyName] ?? null;
+			$userEmail = $user['email'] ?? $userId;
+			$userName = $user['name'] ?? null;
+		} else {
+			$userId = $user->getAuthIdentifier();
+			$userEmail = $user->email ?? $userId;
+			$userName = $user->name ?? null;
+		}
+
+		$request->setAuthenticatedUser($userEmail, $userId, [
+			'email' => $userEmail,
+			'name'  => $userName
 		]);
 	}
 }

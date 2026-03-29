@@ -21,7 +21,7 @@
         <div class="row">
             <div class="col-lg-8 offset-lg-2 text-center">
                 <div class="section-title">
-                    <h3><span class="orange-text">Our</span> New Products</h3>
+                    <h3><span class="orange-text">Produk</span> Baru kami</h3>
                 </div>
             </div>
         </div>
@@ -44,7 +44,7 @@
     </div>
 </div>
 <!-- testimonail-section -->
-<div class="testimonail-section mt-80 mb-150">
+{{-- <div class="testimonail-section mt-80 mb-150">
     <div class="container">
         <div class="row">
             <div class="col-lg-10 offset-lg-1 text-center">
@@ -101,7 +101,7 @@
             </div>
         </div>
     </div>
-</div>
+</div> --}}
 <!-- end testimonail-section -->
 
 <!-- advertisement section -->
@@ -116,14 +116,11 @@
             </div>
             <div class="col-lg-6 col-md-12">
                 <div class="abt-text">
-                    <p class="top-sub">Sejak Tahun 2022</p>
-                    <h2>KITA <span class="orange-text">ECOBOOK</span></h2>
-                    <p>Etiam vulputate ut augue vel sodales. In sollicitudin neque et massa porttitor vestibulum ac vel
-                        nisi. Vestibulum placerat eget dolor sit amet posuere. In ut dolor aliquet, aliquet sapien sed,
-                        interdum velit. Nam eu molestie lorem.</p>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sapiente facilis illo repellat
-                        veritatis minus, et labore minima mollitia qui ducimus.</p>
-                    <a href="about.html" class="boxed-btn mt-4">know more</a>
+                    <p class="top-sub">Sejak Tahun 2026</p>
+                    <h2>KITA <span class="orange-text">BEGAWE</span></h2>
+                    <p>BEGAWE – Marketplace Jasa Digital Pilihan Generasi Kreatif.
+Tingkatkan produktivitas Anda tanpa batas! Temukan ribuan layanan digital mulai dari desain hingga administrasi dalam satu klik. Praktis, cepat, dan transparan. Saatnya serahkan tugas Anda pada ahlinya dan fokus pada apa yang paling penting bagi Anda. Klik di sini untuk temukan layanan terbaik!</p>
+                    <a href="{{url('/home/user/about')}}" class="boxed-btn mt-4">More</a>
                 </div>
             </div>
         </div>

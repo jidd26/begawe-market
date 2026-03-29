@@ -18,9 +18,9 @@
                     <thead>
                         <tr>
                             <th>No</th>
-                            <th>Nama Buku</th>
-                            <th>Author Buku</th>
-                            <th>Penerbit Buku</th>
+                            <th>Nama Produk</th>
+                            <th>Owner</th>
+                            <th>Pembuat Produk</th>
                             <th>Aksi</th>
                         </tr>
                     </thead>

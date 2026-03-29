@@ -10,6 +10,14 @@ class Pesanan extends Model
     use HasFactory;
 
     protected $guarded = ['id'];
+    protected $fillable = [
+    'penjual_id',
+    'transaksi_id',
+    'first_name_keranjang',
+    'status_pesanan',
+    'status_pengiriman',
+    
+];
 
     public function transaksi()
     {

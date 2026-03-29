@@ -123,17 +123,18 @@ h6 {
   transition: all 0.5s;
   z-index: 997;
   transition: all 0.5s;
-  background: rgba(0, 0, 0, 0.9);
+  background: #4371f0;
 }
 
-#header.header-transparent {
+/* #header.header-transparent {
   background: transparent;
-}
+} */
 
-#header.header-scrolled {
-  background: rgba(0, 0, 0, 0.9);
+/* #header.header-scrolled {
+  background: #2845D6;
+  opacity: 95%;
   height: 60px;
-}
+} */
 
 #header .logo h1 {
   font-size: 28px;
@@ -141,6 +142,7 @@ h6 {
   padding: 0;
   line-height: 1;
   font-weight: 700;
+
 }
 
 #header .logo h1 a,
@@ -152,14 +154,14 @@ h6 {
 #header .logo img {
   padding: 0;
   margin: 0;
-  max-height: 40px;
+  max-height: 185px;
 }
 
 /*--------------------------------------------------------------
 # Navigation Menu
 --------------------------------------------------------------*/
 /**
-* Desktop Navigation 
+* Desktop Navigation
 */
 .navbar {
   padding: 0;
@@ -293,7 +295,7 @@ h6 {
 }
 
 /**
-* Mobile Navigation 
+* Mobile Navigation
 */
 .mobile-nav-toggle {
   color: #fff;
@@ -313,6 +315,17 @@ h6 {
     display: none;
   }
 }
+
+@media (max-width: 340px){
+    
+    .logo img{
+        width: 60%;
+
+    }
+
+}
+
+
 
 .navbar-mobile {
   position: fixed;
@@ -422,7 +435,7 @@ h6 {
 
 #hero:before {
   content: "";
-  background: rgb(0, 0, 0);
+  background: #0D1A63;
   position: absolute;
   bottom: 0;
   top: 0;
@@ -441,6 +454,7 @@ h6 {
 #hero h1 span {
   color: #fff;
   border-bottom: 4px solid #F28123;
+
 }
 
 #hero h2 {
@@ -737,11 +751,12 @@ section {
 --------------------------------------------------------------*/
 .about {
   padding: 40px 0 0 0;
+  margin-top: 5rem;
 }
 
 .about .icon-boxes h3 {
   font-size: 28px;
-  font-weight: 700;
+  font-weight:bolder;
   color: #000000;
   margin-bottom: 15px;
 }
@@ -799,9 +814,10 @@ section {
 }
 
 .about .video-box {
-  background: url("../img/about4.png") center center no-repeat;
+  background: url("../img/about-image-4-removebg-preview.png") center center no-repeat ;
   background-size: contain;
-  min-height: 300px;
+  border-radius: 10px;
+  min-height: 290px;
 }
 
 .about .play-btn {
@@ -910,6 +926,9 @@ section {
   padding: 20px;
   background: #f5f5ff;
   transition: ease-in-out 0.3s;
+  border-radius: 15px;
+  box-shadow: rgba(67, 113, 240) 0px 3px 8px;
+
 }
 
 .features .icon-box i {
@@ -953,6 +972,8 @@ section {
   position: relative;
   text-align: center;
   background: #fff;
+  border-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
 }
 
 .counts .count-box i {
@@ -1026,6 +1047,8 @@ section {
   overflow: hidden;
   border-right: 3px solid #fff;
   border-bottom: 3px solid #fff;
+  border-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
 }
 
 .gallery .gallery-item img {
@@ -1572,8 +1595,76 @@ section {
 #footer {
   background: #010351;
   padding: 0 0 30px 0;
+  padding-top: 3rem;
   color: #fff;
   font-size: 14px;
+
+}
+
+footer h4{
+    margin-left: 2rem;
+}
+
+.footer-column{
+    display: flex;
+    justify-content: start;
+    gap: 3rem;
+    left: 0;
+    margin: 2rem;
+    margin-left: 2rem;
+    padding: 0;
+    width: auto;
+    height: 150px;
+}
+
+.footer-column h6{
+    font-weight: bolder;
+}
+
+.footer-column .Tentang-kami{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+
+}
+
+.footer-column .Tentang-kami a{
+    color: white;
+    list-style: none;
+    text-decoration: none;
+
+
+
+}
+
+.footer-column .contact{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
+.footer-column .contact a{
+    color: white;
+    list-style: none;
+    text-decoration: none;
+     ;
+    display: flex;
+    align-items: center;
+    margin:2px;
+    gap:3px;
+}
+
+
+.footer-column .alamat{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+
+}
+.footer-column .alamat p{
+    color: white;
+    list-style: none;
+    text-decoration: none;
+
 }
 
 #footer .footer-top {
@@ -1716,7 +1807,7 @@ section {
   color: #fff;
 }
 
-@media (max-width: 575px) {
+@media (min-width: 349px) {
   #footer .footer-top .footer-info {
     margin: -20px 0 30px 0;
   }

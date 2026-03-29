@@ -53,7 +53,7 @@ Route::get('/latihan/nested',[LatihanPaymentController::class, 'testNest']);
 // Admin
 Route::get('/home/admin', [AdminLoginController::class, 'home'])->name('admin.homeAdmin')->middleware('auth:webadmin');
 Route::get('/login/admin', [AdminLoginController::class, 'index'])->name('login-admin');
-Route::post('/login-admin', [AdminLoginController::class, 'store'])->name('admin.loginAdmin');    
+Route::post('/login-admin', [AdminLoginController::class, 'store'])->name('admin.loginAdmin');
 Route::get('/logout-admin', [AdminLoginController::class, 'logoutAdmin'])->name('admin.logOut')->middleware('auth:webadmin');
 
 Route::resource('/verifikasi-user', VerifikasiController::class)->names([
@@ -84,22 +84,29 @@ Route::resource('/admin-kurir', KurirController::class)->names([
 Route::get('/home/user', [UserLoginController::class, 'home'])->name('user.Home')->middleware('auth');
 Route::get('/home/user/about', [UserLoginController::class, 'aboutUser'])->middleware('auth');
 Route::get('/login/user', [UserLoginController::class, 'index'])->name('login-user');
-Route::post('/login-user', [UserLoginController::class, 'store'])->name('user.loginUser');    
-Route::get('auth/google', [UserLoginController::class, 'redirectGoogle'])->name('user.googleLogin');    
-Route::get('auth/google/call-back', [UserLoginController::class, 'callbackGoogle']);    
+Route::post('/login-user', [UserLoginController::class, 'store'])->name('user.loginUser');
+Route::get('auth/google', [UserLoginController::class, 'redirectGoogle'])->name('user.googleLogin');
+Route::get('auth/google/call-back', [UserLoginController::class, 'callbackGoogle']);
 Route::get('/logout-user', [UserLoginController::class, 'logoutUser'])->name('logout-user');
 Route::get('/register-user', [UserLoginController::class, 'homeRegister']);
-Route::post('/register-user', [UserLoginController::class, 'prosesRegister'])->name('user.registerUser'); 
+Route::post('/register-user', [UserLoginController::class, 'prosesRegister'])->name('user.registerUser');
 Route::get('/home/user/product/buku/{id}', [ProdukBukuController::class, 'getBuku'])->name('user.getProductBuku')->middleware('auth');
 Route::get('/home/user/product/allBuku', [ProdukBukuController::class, 'productAll'])->name('user.getAllBuku')->middleware('auth');
 Route::get('/home/user/product/allBuku/cate/{id}', [ProdukBukuController::class, 'showByCate'])->name('allBuku.cate')->middleware('auth');
 Route::post('/home/user/product/allBuku/store', [ProdukBukuController::class, 'storeToKeranjang'])->name('store.keranjang')->middleware('auth');
 Route::get('/home/user/keranjang', [KeranjangUserController::class, 'indexKeranjang'])->name('user.keranjangUser')->middleware('auth');
+Route::post('/checkout', [KeranjangUserController::class, 'storeToTransaksi'])->name('checkout')->middleware('auth');;
 Route::delete('/home/user/keranjang/delete/{id}', [KeranjangUserController::class, 'deleteKeranjang'])->name('keranjangUser.delete')->middleware('auth');
 Route::get('/home/user/keranjang/transaksi/{id}', [TransaksiController::class, 'transaksiUser'])->name('user.transaksiUser')->middleware('auth');
 Route::get('/home/user/keranjang/prosesTransaksi', [TransaksiController::class, 'lanjut'])->name('user.transaksiUserLanjut')->middleware('auth');
+Route::post('/transaksi/store', [TransaksiController::class, 'place_holder'])->name('transaksi.store')->middleware('auth');
 Route::post('/home/user/keranjang/prosesTransaksi/store', [TransaksiController::class, 'storeTransaksi'])->name('user.transaksiUserProsesLanjut.store')->middleware('auth');
 Route::get('/home/user/history/belanja', [TransaksiController::class, 'homeHistory'])->name('user.history')->middleware('auth');
+
+Route::post('/checkout/{keranjang_id}', [TransaksiController::class, 'checkout'])->name('checkout')->middleware('auth');
+Route::get('/place-order/{transaksi_id}', [TransaksiController::class, 'placeOrder'])->name('place.order')->middleware('auth');
+Route::post('/place-order/{transaksi_id}', [TransaksiController::class, 'placeOrderSubmit'])->name('place.order.submit')->middleware('auth');
+
 
 // Penjual
 Route::get('/home/penjual', [PenjualLoginController::class, 'homePenjual'])->name('penjual.indexPenjual')->middleware('auth:webpenjual');
@@ -121,6 +128,15 @@ Route::resource('/penjual-crud-buku', CrudBukuController::class)->names([
     'create' => 'penjual.crud.buku.create',
     'edit' => 'penjual.crud.buku.edit'
 ])->middleware('auth:webpenjual');
+
+//new penjual
+
+Route::prefix('penjual')->middleware('auth:webpenjual')->group(function() {
+    Route::get('transaksi-masuk', [TransaksiController::class, 'viewTransaksiPenjual'])->name('penjual.transaksi_masuk');
+    Route::get('pesanan-home', [TransaksiController::class, 'homePesananPenjual'])->name('penjual.pesanan');
+    Route::post('pesanan/update', [TransaksiController::class, 'sendToPesanan'])->name('penjual.list.t.store');
+    Route::get('pesanan/detail/{checkout_id}', [TransaksiController::class, 'detailPesananPenjual'])->name('penjual.detail.pesanan');
+});
 
 
 

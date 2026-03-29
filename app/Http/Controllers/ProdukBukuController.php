@@ -17,7 +17,7 @@ class ProdukBukuController extends Controller
         $bukuA = Buku::all();
         return view('user.product.get_buku', [
             'getDB' => $getDataB,
-            'bukuAcak' => $bukuA->random(3)->all()
+            'bukuAcak' => $bukuA->random(1)->all()
         ]);
     }
 

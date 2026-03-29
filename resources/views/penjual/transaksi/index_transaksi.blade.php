@@ -13,13 +13,13 @@
         <div class="table-responsive">
             <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
                 @if (is_null($dataPesanan) || $dataPesanan->isEmpty())
-                    <h2>Anda Belum Mempunyai Produk Buku</h2>
+                    <h2>Anda Belum Mempunyai Produk </h2>
                 @else
                     <thead>
                         <tr>
                             <th>No</th>
                             <th>Nama Pembeli</th>
-                            <th>Nama Buku</th>
+                            <th>Nama Produk</th>
                             <th>Quantity</th>
                             <th>Total Harga</th>
                             <th>Waktu Beli</th>

@@ -11,9 +11,9 @@
             @method('PUT')
             @csrf
             <input type="hidden" name="id_penjual" value="{{Auth::guard('webpenjual')->user()->id}}">
-            
+
             <div class="form-group">
-                <label for="exampleInputEmail1">Category Buku</label>
+                <label for="exampleInputEmail1">Category Produk</label>
                 <select class="form-control" name="id_category" id="exampleFormControlSelect1">
                     <option selected>Chose..</option>
                     @foreach ($dataCate as $item)
@@ -27,7 +27,7 @@
             </div>
 
             <div class="form-group">
-                <label for="exampleInputEmail1">Nama Buku</label>
+                <label for="exampleInputEmail1">Nama Produk</label>
                 <input type="text" name="nama_buku" value="{{ old('nama_buku', $dBuku->nama_buku)}}"
                     class="form-control @error('nama_buku') is-invalid @enderror" id="exampleInputEmail1"
                     aria-describedby="emailHelp">
@@ -39,7 +39,7 @@
             </div>
 
             <div class="form-group">
-                <label for="exampleInputEmail1">Author Buku</label>
+                <label for="exampleInputEmail1">Owner produk</label>
                 <input type="text" name="author_buku" value="{{ old('author_buku', $dBuku->author_buku)}}"
                     class="form-control @error('author_buku') is-invalid @enderror" id="exampleInputEmail1"
                     aria-describedby="emailHelp">
@@ -51,7 +51,7 @@
             </div>
 
             <div class="form-group">
-                <label for="exampleInputEmail1">Penerbit Buku</label>
+                <label for="exampleInputEmail1">Pembuat Produk</label>
                 <input type="text" name="penerbit_buku" value="{{ old('penerbit_buku', $dBuku->penerbit_buku)}}"
                     class="form-control @error('penerbit_buku') is-invalid @enderror" id="exampleInputEmail1"
                     aria-describedby="emailHelp">
@@ -63,7 +63,7 @@
             </div>
 
             <div class="form-group">
-                <label for="exampleInputEmail1">Tahun Terbit</label>
+                <label for="exampleInputEmail1">Tanggal dibuat</label>
                 <input type="date" name="tahun_terbit" value="{{ old('tahun_terbit', $dBuku->tahun_terbit)}}"
                     class="form-control @error('tahun_terbit') is-invalid @enderror" id="exampleInputEmail1"
                     aria-describedby="emailHelp">
@@ -75,7 +75,7 @@
             </div>
 
             <div class="form-group">
-                <label for="exampleInputEmail1">Harga Buku</label>
+                <label for="exampleInputEmail1">Harga</label>
                 <input type="number" name="harga_buku" value="{{ old('harga_buku', $dBuku->harga_buku)}}"
                     class="form-control @error('harga_buku') is-invalid @enderror" id="exampleInputEmail1"
                     aria-describedby="emailHelp">
@@ -87,7 +87,7 @@
             </div>
 
             <div class="form-group">
-                <label for="exampleInputEmail1">Gambar Buku</label>
+                <label for="exampleInputEmail1">Gambar Produk</label>
                 <input type="hidden" name="oldGambarBuku" value="{{$dBuku->gambar_buku}}">
                 @if ($dBuku->gambar_buku)
                     <img src="{{asset('storage/' . $dBuku->gambar_buku)}}" class="img-preview img-fluid mb-3 col-sm-5 d-block">
@@ -106,7 +106,7 @@
             </div>
 
             <div class="form-group">
-                <label for="exampleInputEmail1">Deskrispi Buku</label>
+                <label for="exampleInputEmail1">Deskrispi Produk</label>
                 <input id="deskripsi_buku" type="hidden" name="deskripsi_buku" value="{{old('deskripsi_buku', $dBuku->deskripsi_buku)}}">
                 <trix-editor input="deskripsi_buku"></trix-editor>
                 @error('deskripsi_buku')

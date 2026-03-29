@@ -9,7 +9,7 @@
         content="Responsive Bootstrap4 Shop Template, Created by Imran Hossain from https://imransdesign.com/">
 
     <!-- title -->
-    <title>Home Pembeli</title>
+    <title>Beranda</title>
 
     <!-- google font -->
     <link href="{{asset('https://fonts.googleapis.com/css?family=Open+Sans:300,400,700')}}" rel="stylesheet">
@@ -52,7 +52,7 @@
                         <!-- logo -->
                         <div class="site-logo">
                             <a href="{{url('/home/user')}}">
-                                <img src="{{asset('user/assets/img/logo2.png')}}" alt="">
+                                <img src="{{asset('/assets/img/logo-begawe-new-2.png')}}" alt="" style="width: 100%">
                             </a>
                         </div>
                         <!-- logo -->
@@ -61,14 +61,14 @@
                         <nav class="main-menu">
                             <ul>
                                 <li class="{{ Request::is('home/user') ? 'current-list-item ' : ''}}">
-                                    <a href="{{url('/home/user')}}">Home</a></li>
+                                    <a href="{{url('/home/user')}}">Beranda</a></li>
                                 <li class="{{ Request::is('home/user/about') ? 'current-list-item ' : ''}}"><a
-                                        href="{{url('/home/user/about')}}">About</a></li>
+                                        href="{{url('/home/user/about')}}">Tentang</a></li>
                                 <li class="{{ Request::is('home/user/product/*') ? 'current-list-item ' : ''}}"><a
                                         href="{{route('user.getAllBuku')}}">Produk Lainya</a></li>
-                                <li class="{{ Request::is('home/user/keranjang', 'home/user/keranjang/*') ? 'current-list-item ' : ''}}"><a 
+                                <li class="{{ Request::is('home/user/keranjang', 'home/user/keranjang/*') ? 'current-list-item ' : ''}}"><a
                                     href="{{route('user.keranjangUser')}}">Keranjang Anda</a></li>
-                                <li class="{{ Request::is('home/user/history/belanja') ? 'current-list-item ' : ''}}"><a 
+                                <li class="{{ Request::is('home/user/history/belanja') ? 'current-list-item ' : ''}}"><a
                                     href="{{route('user.history')}}">Histori Belanja</a></li>
                                 <li>
                                     <div class="header-icons">
@@ -76,7 +76,7 @@
                                 </li>
                             </ul>
                         </nav>
-                        <a class="mobile-show search-bar-icon" href="#"><i class="fas fa-search"></i></a>
+                        {{-- <a class="mobile-show search-bar-icon" href="#"><i class="fas fa-search"></i></a> --}}
                         <div class="mobile-menu"></div>
                         <!-- menu end -->
                     </div>
@@ -111,7 +111,7 @@
                 <div class="col-lg-9 offset-lg-2 text-center">
                     <div class="hero-text">
                         <div class="hero-text-tablecell">
-                            <p class="subtitle">ECO<b>BOOK</b></p>
+                            <p class="subtitle">BE<b>GAWE</b></p>
                             <h1>Selamat Datang <b>{{Auth::user()->first_name}}</b></h1>
                             <div class="hero-btns">
                                 <a href="{{route('logout-user')}}" class="bordered-btn">Log Out</a>
@@ -136,7 +136,7 @@
                         </div>
                         <div class="content">
                             <h3>Harga Terjangkau</h3>
-                            <p>Buku - Buku Yang Dijual Pasti Tidak Akan Membuat Kecewa</p>
+                            <p>produk Yang Dijual Pasti Tidak Akan Membuat Kecewa</p>
                         </div>
                     </div>
                 </div>
@@ -175,9 +175,9 @@
         <div class="container">
             <div class="row">
                 <div class="col-lg-6 col-md-12">
-                    <p>Copyrights &copy; 2019 - <a href="https://imransdesign.com/">Imran Hossain</a>, All Rights
+                    <p>Copyrights &copy; 2026 - <a href="https://imransdesign.com/">Zahid hafizh</a>, All Rights
                         Reserved.<br>
-                        Distributed By - <a href="https://themewagon.com/">Themewagon</a>
+                        Distributed By - <a href="https://themewagon.com/"> tim Nanda akhmad taufiq</a>
                     </p>
                 </div>
                 <div class="col-lg-6 text-right col-md-12">

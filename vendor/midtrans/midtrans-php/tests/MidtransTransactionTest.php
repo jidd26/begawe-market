@@ -6,7 +6,7 @@ class MidtransTransactionTest extends \PHPUnit_Framework_TestCase
 
     public function testStatus()
     {
-        Config::$serverKey = 'MyVerySecretKey';
+        Config::$serverKey = 'Mid-client-DqhAIhVgp1_NtEBN';
         MT_Tests::$stubHttp = true;
         MT_Tests::$stubHttpResponse = '{
             "status_code": "200",
@@ -225,7 +225,7 @@ class MidtransTransactionTest extends \PHPUnit_Framework_TestCase
             "refund_amount": "10000.00",
             "refund_key": "reference1"
         }';
-        
+
         $params = array(
             'refund_key' => 'reference1',
             'amount' => 10000,

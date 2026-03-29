@@ -4,7 +4,7 @@
 
 <!-- check out section -->
 <div class="checkout-section mt-150 mb-150">
-    <div class="container">
+    {{-- <div class="container">
         <div class="row">
             <div class="col-lg-8">
                 <div class="checkout-accordion-wrap">
@@ -34,7 +34,7 @@
                         </div>
                     </div>
                 </div>
-            </div>
+            </div> --}}
 
             <div class="col-lg-4">
                 <div class="order-details-wrap">
@@ -47,32 +47,32 @@
                         </thead>
                         <tbody class="order-details-body">
                             <tr>
-                                <td>Nama Buku</td>
-                                <td>{{$gtKeranjang->buku->nama_buku}}</td>
+                                <td>Nama Product</td>
+                                <td>{{$transaksi->nama_buku_keranjang}}</td>
                             </tr>
                             <tr>
                                 <td>Quantity</td>
-                                <td>{{$gtKeranjang->quantity}}</td>
+                                <td>{{$transaksi->quantity}}</td>
                             </tr>
                             <tr>
                                 <td>Harga Satuan</td>
-                                <td>Rp. @currency($gtKeranjang->buku->harga_buku)</td>
+                                <td>Rp. @currency($transaksi->price_keranjang)</td>
                             </tr>
                             <tr>
                                 <td>Total Keseluruhanya</td>
-                                <td>Rp. @currency($gtKeranjang->buku->harga_buku * $gtKeranjang->quantity)</td>
+                                <td>Rp. @currency($transaksi->price_keranjang * $transaksi->quantity)</td>
                             </tr>
                         </tbody>
                     </table>
                     <br>
-                    <form action="{{route('user.transaksiUserLanjut')}}" method="GET">
+                    <form action="{{route('place.order.submit',['transaksi_id' => $transaksi->transaksi_id])}}" method="POST">
                         @csrf
                         <a href="{{url('/home/user/keranjang')}}" class="boxed-btn">Kembali</a>
-                        <input type="hidden" name="id_transaksi" value="{{$gtKeranjang->id}}">
-                        <input type="hidden" name="penjual_id" value="{{$gtKeranjang->penjual_id}}">
-                        <input type="hidden" name="nama_buku_keranjang" value="{{$gtKeranjang->buku->nama_buku}}">
-                        <input type="hidden" name="quantity_keranjang" value="{{$gtKeranjang->quantity}}">
-                        <input type="hidden" name="price_keranjang" value="{{$gtKeranjang->buku->harga_buku}}">
+                        <input type="hidden" name="id_transaksi" value="{{$transaksi->id}}">
+                        <input type="hidden" name="penjual_id" value="{{$transaksi->penjual_id}}">
+                        <input type="hidden" name="nama_buku_keranjang" value="{{$transaksi->nama_buku_keranjang}}">
+                        <input type="hidden" name="quantity_keranjang" value="{{$transaksi->quantity}}">
+                        <input type="hidden" name="price_keranjang" value="{{$transaksi->price_keranjang}}">
                         <input type="hidden" name="first_name_keranjang" value="{{auth()->user()->first_name}}">
                         <input type="hidden" name="last_name_keranjang" value="{{auth()->user()->last_name}}">
                         <input type="hidden" name="email_keranjang" value="{{auth()->user()->email}}">

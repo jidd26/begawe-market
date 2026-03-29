@@ -77,7 +77,7 @@
                         </thead>
                         <tbody>
                             <tr class="total-data">
-                                <td><strong>Hagra Buku: </strong></td>
+                                <td><strong>Harga Buku: </strong></td>
                                 <td>Rp. @currency($item2->buku->harga_buku)</td>
                             </tr>
                             <tr class="total-data">
@@ -90,9 +90,17 @@
                             </tr>
                         </tbody>
                     </table>
+                    {{-- <form method="post">
                     <div class="cart-buttons">
-                        <a href="{{route('user.transaksiUser', $item2->id)}}" class="boxed-btn black">Check Out</a>
+                        <a href="{{route('checkout', $item2->id)}}" class="boxed-btn black">Check Out</a>
                     </div>
+                    </form> --}}
+
+                    <form method="POST" action="{{ route('checkout', $item2->id) }}">
+                     @csrf
+                        <button type="submit" class="boxed-btn black">Checkout</button>
+                    </form>
+
                 </div>
                 @endforeach
             </div>

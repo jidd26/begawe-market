@@ -13,13 +13,13 @@
         <div class="table-responsive">
             <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
                 @if ($dPesanan->isEmpty())
-                    <h2>Anda Belum Mempunyai Produk Buku</h2>
+                    <h2>Anda Belum Mempunyai Produk </h2>
                 @else
                     <thead>
                         <tr>
                             <th>No</th>
                             <th>Nama Pembeli</th>
-                            <th>Nama Buku</th>
+                            <th>Nama Produk</th>
                             <th>Total Harga</th>
                             <th>Status Pesanan</th>
                             <th>Status Pengiriman</th>
@@ -31,8 +31,8 @@
                         <tr>
                                 <td>{{$loop->iteration}}</td>
                                 <td>{{$item->first_name_keranjang}}</td>
-                                <td>{{$item->transaksi->nama_buku_keranjang}}</td>
-                                <td>@currency($item->transaksi->gross_amount)</td>
+                                <td>{{$item->nama_buku_keranjang}}</td>
+                                <td>@currency($item->gross_amount)</td>
                                 <td>{{$item->status_pesanan}}</td>
                                 <td>{{$item->status_pengiriman}}</td>
                                 <td>Aksi</td>

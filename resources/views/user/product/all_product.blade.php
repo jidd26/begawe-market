@@ -18,7 +18,7 @@
                 </form>
             </div>
         </div>
-        {{-- <div class="row justify-content-center mb-5">
+        <div class="row justify-content-center mb-5">
             <div class="col-md-6">
                 <form action="/home/user/product/allBuku">
                     <div class="input-group">
@@ -26,7 +26,7 @@
                             aria-label="Example select with button addon">
                             @foreach ($allCate as $item3)
                                 <option value="{{$item3->id}}">{{$item3->nama_category}}</option>
-                            @endforeach   
+                            @endforeach
                         </select>
                         <div class="input-group-append">
                             <button class="btn btn-primary" submit="button">Cari Kategori</button>
@@ -34,7 +34,7 @@
                     </div>
                 </form>
             </div>
-        </div> --}}
+        </div>
         <div class="row">
             <div class="col-md-12">
                 <div class="product-filters">

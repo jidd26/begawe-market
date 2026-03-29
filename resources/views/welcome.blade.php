@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>ECOBOOK</title>
+  <title>BEGAWE</title>
   <meta content="" name="description">
   <meta content="" name="keywords">
 
@@ -36,18 +36,18 @@
     <div class="container d-flex align-items-center justify-content-between">
 
       <div class="logo">
-        <h1><a href="/"><span><img src="{{asset('user/assets/img/logo2.png')}}" alt=""></span></a></h1>
+        <h1><a href="/"><span><img src="{{asset('assets/img/logo-begawe-new-2.png')}}" alt=""></span></a></h1>
         <!-- Uncomment below if you prefer to use an image logo -->
         <!-- <a href="index.html"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
       </div>
 
       <nav id="navbar" class="navbar">
         <ul>
-          <li><a class="nav-link scrollto active" href="#hero">Home</a></li>
-          <li><a class="nav-link scrollto" href="#about">About</a></li>
-          <li><a class="nav-link scrollto" href="#features">Features</a></li>
-          <li><a class="nav-link scrollto" href="#gallery">Gallery</a></li>
-          <li><a class="nav-link scrollto" href="#team">Team</a></li>
+          <li><a class="nav-link scrollto active" href="#hero">Beranda</a></li>
+          <li><a class="nav-link scrollto" href="#about">Tentang kami</a></li>
+          <li><a class="nav-link scrollto" href="#features">Layanan</a></li>
+          <li><a class="nav-link scrollto" href="#gallery">Gallery Produk</a></li>
+          {{-- <li><a class="nav-link scrollto" href="#team">Tim</a></li> --}}
           <li><a class="nav-link scrollto" href="{{url('/login/user')}}" style="color: #ffa76e">Login</a></li>
         </ul>
         <i class="bi bi-list mobile-nav-toggle"></i>
@@ -63,15 +63,15 @@
       <div class="row justify-content-between">
         <div class="col-lg-7 pt-5 pt-lg-0 order-2 order-lg-1 d-flex align-items-center">
           <div data-aos="zoom-out">
-            <h1>Buy & Sell Used Book <span>ECOBOOK</span></h1>
-            <h2>Jual beli buku bekas aman dan terpercaya</h2>
+            <h1>Welcome to <br><span>BEGAWE</span> Market</h1>
+            <h2>Hadir untuk bantu brand-mu, dipercaya, dan dipilih </h2>
             <div class="text-center text-lg-start">
-              <a href="#about" class="btn-get-started scrollto">Get Started</a>
+              <a href="#about" class="btn-get-started scrollto">Jelajah -></a>
             </div>
           </div>
         </div>
         <div class="col-lg-4 order-1 order-lg-2 hero-img" data-aos="zoom-out" data-aos-delay="300">
-          <img src="assets/img/hero-img2.png" class="img-fluid animated" alt="">
+          <img src="assets/img/hero-image3new-removebg-preview.png" class="img-fluid animated" alt="">
         </div>
       </div>
     </div>
@@ -100,32 +100,32 @@
       <div class="container-fluid">
 
         <div class="row">
-          <div class="col-xl-5 col-lg-6 video-box d-flex justify-content-center align-items-stretch" data-aos="fade-right">
-            <a href="https://www.youtube.com/watch?v=IT2b4TJNH6c&ab_channel=Kreativv" class="glightbox play-btn mb-4"></a>
+          <div class="col-xl-5 col-lg-6 video-box d-flex justify-content-center align-items-stretch "  data-aos="fade-right">
+            {{-- <a href="https://www.youtube.com/watch?v=IT2b4TJNH6c&ab_channel=Kreativv" class="glightbox play-btn mb-4"></a> --}}
           </div>
 
           <div class="col-xl-7 col-lg-6 icon-boxes d-flex flex-column align-items-stretch justify-content-center py-5 px-lg-5" data-aos="fade-left">
-            <h3>Ecobook</h3>
-            <p>Singkatan dari E-Commerce Book, merupakan website yang memudahkan untuk para penjual buku bekas, untuk menjual buku - bukunya secara online dan juga memudahkan masyarakat jika ingin membeli buku bekas secara online.
+            <h3>Begawe</h3>
+            <p> merupakan E-Warung yang memudahkan untuk para penjual dan Penikmat jajanan lokal, untuk menjual Productnya secara online dan juga memudahkan masyarakat jika ingin membeli jajanan lokal secara online.
             </p>
 
             <div class="icon-box" data-aos="zoom-in" data-aos-delay="100">
               <h3>Target</h3><br>
               <div class="icon"><i class="bi bi-person-badge"></i></div>
-              <h4 class="title">Anak Milenial</h4>
-              <p class="description">Semakin pesatnya kemajuan teknologi di era digital, terutama di kalangan milenial yang lebih dekat dengan smartphone, membuat minat membaca buku semakin berkurang</p>
+              <h4 class="title">Mahasiswa GEN-Z</h4>
+              <p class="description">Semakin pesatnya kemajuan teknologi di era digital, terutama di kalangan Mahasiswa Gen-Z yang lebih dekat dengan smartphone, yang lebih memilih memesan cemilan secara online</p>
             </div>
 
             <div class="icon-box" data-aos="zoom-in" data-aos-delay="200">
               <div class="icon"><i class="bi bi-bookmark-heart"></i></i></div>
-              <h4 class="title">Pecinta Buku</h4>
-              <p class="description">Buku memiliki tempat tersendiri di hati pencintanya </p>
+              <h4 class="title">Pelaku Usaha</h4>
+              <p class="description">Mengakomodasi Pelaku usaha dalam memasarkan produk </p>
             </div>
 
             <div class="icon-box" data-aos="zoom-in" data-aos-delay="300">
               <div class="icon"><i class="bi bi-people"></i></i></div>
-              <h4 class="title">Masyarakat</h4>
-              <p class="description">Memudahkan masyarakat jika ingin membeli buku bekas secara online
+              <h4 class="title">Masyarakat sekitar</h4>
+              <p class="description">Memudahkan masyarakat jika ingin membeli produk secara online
               </p>
             </div>
 
@@ -140,8 +140,8 @@
       <div class="container">
 
         <div class="section-title" data-aos="fade-up">
-          <h2>Features</h2>
-          <p>Fitur Ecobook</p>
+          <h2>Layanan</h2>
+          <p>Layanan</p>
         </div>
 
         <div class="row" data-aos="fade-left">
@@ -178,13 +178,13 @@
           <div class="col-lg-3 col-md-4 mt-4">
             <div class="icon-box" data-aos="zoom-in" data-aos-delay="350">
               <i class="bi bi-search" style="color: #11dbcf;"></i>
-              <h3><a href="">Search Book</a></h3>
+              <h3><a href="">Search Product</a></h3>
             </div>
           </div>
           <div class="col-lg-3 col-md-4 mt-4">
             <div class="icon-box" data-aos="zoom-in" data-aos-delay="400">
               <i class="bi bi-file-earmark-plus" style="color: #4233ff;"></i>
-              <h3><a href="">Tambah Buku</a></h3>
+              <h3><a href="">Tambah Product</a></h3>
             </div>
           </div>
           <div class="col-lg-3 col-md-4 mt-4">
@@ -249,7 +249,7 @@
             <div class="count-box">
               <i class="bi bi-book"></i>
               <span data-purecounter-start="0" data-purecounter-end="{{$cBuku}}" data-purecounter-duration="1" class="purecounter"></span>
-              <p>Buku</p>
+              <p>Product</p>
             </div>
           </div>
 
@@ -271,11 +271,11 @@
       <div class="container">
 
         <div class="section-title" data-aos="fade-up">
-          <h2>Gallery</h2>
-          <p>Check our Gallery</p>
+          <h2>Katalog</h2>
+          <p>Katalog Produk</p>
         </div>
 
-        <div class="row g-0" data-aos="fade-left">
+        <div class="row g-3" data-aos="fade-left">
 
           <div class="col-lg-3 col-md-4">
             <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
@@ -347,7 +347,7 @@
     </section><!-- End Gallery Section -->
 
     <!-- ======= Team Section ======= -->
-    <section id="team" class="team">
+    {{-- <section id="team" class="team">
       <div class="container">
 
         <div class="section-title" data-aos="fade-up">
@@ -408,7 +408,42 @@
         </div>
 
       </div>
-    </section><!-- End Team Section -->
+    </section><!-- End Team Section --> --}}
+
+    <!-- ======= footer ======= -->
+    <section id="footer" class="footer">
+        <footer>
+            <h4 style="font-weight: bolder">BEGAWE</h4>
+            <hr style="width: 80%">
+            <div class="footer-column" >
+
+                <div class="Tentang-kami">
+                    <h6 style="font-weight: bolder padding: 0">Tentang</h6>
+                    <hr>
+                    <a href="#features">layanan</a>
+                    <a href="#gallery">Katalog Produk</a>
+                    <a href=""></a>
+
+                </div>
+                <div class="contact">
+                    <h6>Kontak kami</h6>
+                    <hr>
+                    <a href="https://www.instagram.com/begawe_nian?igsh=MWE2ZWdiaWdtYnBvYg==" style="color:white"><img src="assets/img/instagram.png" style="width:20px">Instagram</a>
+                    <a href=""><img src="assets/img/whatsapp.png" style="width:20px">Whatsapp</a>
+                    <a href=""><img src="assets/img/tik-tok (1).png" style="width:20px">Tiktok</a>
+
+                </div>
+                <div class="alamat">
+                    <h6>Alamat</h6>
+                    <hr>
+                    <p>Mendalo Darat, Kab. Muaro Jambi</p>
+
+                </div>
+            </div>
+        </footer>
+
+
+    </section>
   </main><!-- End #main -->
   <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
   <div id="preloader"></div>

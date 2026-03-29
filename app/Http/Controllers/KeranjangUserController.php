@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
 use App\Models\Keranjang;
+use App\Models\Transaksi;
 use App\Models\Category;
 
 class KeranjangUserController extends Controller
@@ -21,7 +22,27 @@ class KeranjangUserController extends Controller
 
     public function storeToTransaksi(Request $request)
     {
+        $request->validate([
+        'first_name_keranjang' => 'required',
+    ]);
 
+    // Generate ID transaksi unik
+    $transaksi_id = 'TRX-' . time();
+
+    // Simpan ke database
+    $transaksi = Transaksi::create([
+        'penjual_id' => auth()->id(), // bisa diganti auth()->id()
+        'transaksi_id' => $transaksi_id,
+        'first_name_keranjang' => $request->first_name_keranjang,
+        'status_pesanan' => 'pending',
+        
+    ]);
+
+    return response()->json([
+        'success' => true,
+        'message' => 'Checkout berhasil',
+        'data' => $transaksi
+    ]);
     }
 
     public function deleteKeranjang($id)

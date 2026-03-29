@@ -56,9 +56,9 @@
             @endif
         </div>
         {{$datBook->links('paginate.paginate_user')}}
-        {{-- <div class="d-flex justify-content-end">
+        <div class="d-flex justify-content-end">
             {{$allBuku->links()}}
-    </div> --}}
+    </div>
 </div>
 </div>
 
