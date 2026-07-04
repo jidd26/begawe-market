@@ -8,7 +8,7 @@ use Illuminate\Database\Eloquent\Model;
 class NextRegister extends Model
 {
     use HasFactory;
-
+    protected $fillable = ['lokasi_toko','no_wa','foto_toko', 'foto_ktp','sertefikat_toko'];
     protected $guarded = ['id'];
 
     public function penjual()

@@ -62,8 +62,8 @@
                             <ul>
                                 <li class="{{ Request::is('home/user') ? 'current-list-item ' : ''}}">
                                     <a href="{{url('/home/user')}}">Beranda</a></li>
-                                <li class="{{ Request::is('home/user/about') ? 'current-list-item ' : ''}}"><a
-                                        href="{{url('/home/user/about')}}">Tentang</a></li>
+                                {{-- <li class="{{ Request::is('home/user/about') ? 'current-list-item ' : ''}}"><a
+                                        href="{{url('/home/user/about')}}">Tentang</a></li> --}}
                                 <li class="{{ Request::is('home/user/product/*') ? 'current-list-item ' : ''}}"><a
                                         href="{{route('user.getAllBuku')}}">Produk Lainya</a></li>
                                 <li class="{{ Request::is('home/user/keranjang', 'home/user/keranjang/*') ? 'current-list-item ' : ''}}"><a

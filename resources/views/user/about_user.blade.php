@@ -4,9 +4,9 @@
 <div class="feature-bg">
     <div class="container">
         <div class="row">
-            <div class="col-lg-7">
+            <div class="col-lg-7">               
                 <div class="featured-text">
-                    <h2 class="pb-3">Target <span class="orange-text">ECOBOOK</span></h2>
+                    <h2 class="pb-3">Target <span class="orange-text">BEGAWE MARKET</span></h2>
                     <div class="row">
                         <div class="col-lg-6 col-md-6 mb-4 mb-md-5">
                             <div class="list-box d-flex">
@@ -40,7 +40,7 @@
                                     <p>Memudahkan masyarakat jika ingin membeli buku bekas secara online.</p>
                                 </div>
                             </div>
-                        </div>    
+                        </div>
                     </div>
                 </div>
             </div>
@@ -48,7 +48,7 @@
     </div>
 </div>
 <!-- team section -->
-<div class="mt-150">
+{{-- <div class="mt-150">
     <div class="container">
         <div class="row">
             <div class="col-lg-8 offset-lg-2 text-center">
@@ -95,11 +95,11 @@
             </div>
         </div>
     </div>
-</div>
+</div> --}}
 <!-- end team section -->
 
 <!-- testimonail-section -->
-<div class="testimonail-section mt-80 mb-150">
+{{-- <div class="testimonail-section mt-80 mb-150">
     <div class="container">
         <div class="row">
             <div class="col-lg-10 offset-lg-1 text-center">
@@ -156,6 +156,6 @@
             </div>
         </div>
     </div>
-</div>
+</div> --}}
 
 @endsection

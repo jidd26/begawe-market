@@ -148,7 +148,7 @@
           <div class="col-lg-3 col-md-4">
             <div class="icon-box" data-aos="zoom-in" data-aos-delay="50">
               <i class="bi bi-box-arrow-in-left" style="color: #ffbb2c;"></i>
-              <h3><a href="">Login</a></h3>
+              <h3><a href="{{url('/login/user')}}">Login</a></h3>
             </div>
           </div>
           <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
